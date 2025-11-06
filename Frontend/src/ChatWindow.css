@@ -1,0 +1,186 @@
+.chatWindow {
+  background-color: transparent;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative; /* Needed for welcome screen */
+}
+
+/* --- New Welcome Screen --- */
+/* This is shown when it's a new chat */
+.welcome-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  padding-bottom: 20vh; /* Move it up a bit */
+  z-index: 1; /* Sits on top of the chat area */
+}
+
+.welcome-logo {
+  width: 60px;
+  height: 60px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.welcome-screen h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #f8f8f2;
+}
+/* --- End Welcome Screen --- */
+
+
+/* navbar */
+.navbar {
+  width: 100%;
+  max-width: 800px; /* Match chat width */
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.navbar span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f8f8f2;
+}
+
+.userIconDiv {
+  margin: 0;
+}
+
+.userIcon {
+  background-color: #bd93f9; /* Purple */
+  color: #282a36;
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.userIcon:hover {
+  transform: scale(1.1);
+}
+
+/* chat input */
+.chatInput {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: transparent; /* Sits on the app gradient */
+}
+
+.inputBox {
+  width: 100%;
+  position: relative;
+  max-width: 800px; /* Wider, cleaner */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #44475a;
+  background-color: #282a36;
+  padding: 18px 55px 18px 20px; /* Make room for button */
+  font-size: 1rem;
+  border-radius: 12px;
+  color: #f8f8f2;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+input:focus {
+  outline: none;
+  border-color: #bd93f9;
+  box-shadow: 0 0 0 3px rgba(189, 147, 249, 0.3);
+}
+
+#submit {
+  cursor: pointer;
+  height: 40px;
+  width: 40px;
+  font-size: 1rem;
+  position: absolute;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: #44475a;
+  color: #f8f8f2;
+  transition: all 0.2s ease;
+}
+
+/* Only show hover on non-empty input */
+input:not(:placeholder-shown) + #submit {
+  background-color: #50fa7b; /* Green */
+  color: #282a36;
+}
+
+#submit:hover {
+  transform: scale(1.1);
+}
+
+.info {
+  font-size: 0.75rem;
+  padding: 0.75rem;
+  color: #6272a4; /* Lighter purple/gray */
+}
+
+/* dropdown css */
+.dropDown {
+  position: absolute;
+  top: 4.5rem;
+  right: 1.5rem;
+  width: 180px;
+  background-color: #3a3b43;
+  padding: 0.5rem;
+  border-radius: 8px;
+  text-align: left;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid #44475a;
+}
+
+.dropDownItem {
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+  color: #f8f8f2;
+}
+
+.dropDownItem:hover {
+  background-color: #44475a;
+  border-radius: 6px;
+}

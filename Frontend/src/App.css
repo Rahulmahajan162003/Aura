@@ -1,0 +1,37 @@
+/* Import a modern, clean font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Global resets for a cleaner look */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #ececec;
+}
+
+body {
+  background-color: #1e1f26; /* Fallback */
+}
+
+.app {
+  /* A subtle gradient for the background */
+  background-image: linear-gradient(to right top, #282a36, #252732, #23242e, #20212a, #1e1f26);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for a polished look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #282a36;
+}
+::-webkit-scrollbar-thumb {
+  background: #44475a;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6272a4;
+}
